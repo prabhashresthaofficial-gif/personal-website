@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prabha Shrestha Resume</title>
+    <style>
+      :root {
+        color: #111827;
+        font-family: Inter, Arial, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #eef2ff;
+        margin: 0;
+        padding: 32px;
+      }
+
+      .page {
+        background: #ffffff;
+        box-shadow: 0 18px 50px rgba(15, 23, 42, 0.14);
+        margin: 0 auto;
+        max-width: 880px;
+        padding: 44px;
+      }
+
+      header {
+        border-bottom: 2px solid #1e1b4b;
+        display: grid;
+        gap: 18px;
+        grid-template-columns: 1fr auto;
+        padding-bottom: 24px;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        color: #0f172a;
+        font-size: 42px;
+        line-height: 1;
+        margin-bottom: 10px;
+      }
+
+      .role {
+        color: #4c1d95;
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      .summary {
+        color: #334155;
+        line-height: 1.6;
+        margin-bottom: 0;
+      }
+
+      .contact {
+        color: #334155;
+        font-size: 13px;
+        line-height: 1.8;
+        text-align: right;
+      }
+
+      section {
+        border-bottom: 1px solid #e2e8f0;
+        padding: 24px 0;
+      }
+
+      section:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      h2 {
+        color: #1e1b4b;
+        font-size: 15px;
+        letter-spacing: 0;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+
+      h3 {
+        color: #0f172a;
+        font-size: 18px;
+        margin-bottom: 4px;
+      }
+
+      .meta {
+        color: #64748b;
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      ul {
+        margin: 10px 0 0;
+        padding-left: 20px;
+      }
+
+      li {
+        color: #334155;
+        line-height: 1.55;
+        margin-bottom: 6px;
+      }
+
+      .grid {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 8px;
+      }
+
+      .pill-list span {
+        background: #eef2ff;
+        border: 1px solid #dbeafe;
+        border-radius: 8px;
+        color: #1e1b4b;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 7px 9px;
+      }
+
+      .print-actions {
+        display: flex;
+        justify-content: center;
+        margin: 0 auto 18px;
+        max-width: 880px;
+      }
+
+      .print-actions button {
+        background: #1e1b4b;
+        border: 0;
+        border-radius: 8px;
+        color: #ffffff;
+        cursor: pointer;
+        font-weight: 700;
+        padding: 12px 16px;
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+
+        .page {
+          box-shadow: none;
+          max-width: none;
+          padding: 0;
+        }
+
+        .print-actions {
+          display: none;
+        }
+      }
+
+      @media (max-width: 720px) {
+        body {
+          padding: 14px;
+        }
+
+        .page {
+          padding: 24px;
+        }
+
+        header,
+        .grid {
+          grid-template-columns: 1fr;
+        }
+
+        .contact {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="print-actions">
+      <button type="button" onclick="window.print()">Print or Save as PDF</button>
+    </div>
+    <main class="page">
+      <header>
+        <div>
+          <h1>Prabha Shrestha</h1>
+          <p class="role">Digital Marketing Freelancer | Data Specialist | BBA Graduate</p>
+          <p class="summary">
+            BBA graduate from Nepal with 4+ years of professional experience as a Data Specialist
+            at Sprout Technology Service Pvt. Ltd., operating for CloudFactory USA. Skilled in
+            digital marketing, business growth, lead generation, communication, SEO, content
+            marketing, email marketing, media ads, and data-driven problem solving.
+          </p>
+        </div>
+        <div class="contact">
+          Nepal<br />
+          prabhashrestha.official@gmail.com<br />
+          www.linkedin.com/in/prabha-shrestha<br />
+          instagram.com/prabha.shrestha25
+        </div>
+      </header>
+
+      <section>
+        <h2>Experience</h2>
+        <h3>Data Specialist</h3>
+        <p class="meta">Sprout Technology Service Pvt. Ltd. (CloudFactory Nepal / USA) | October 2020 - January 2025</p>
+        <p>
+          Worked under CloudFactory's operational framework serving international projects based in
+          the USA.
+        </p>
+        <ul>
+          <li>Handled data processing and management while maintaining accuracy and confidentiality.</li>
+          <li>Supported project coordination, quality assurance, output tracking, and delivery requirements.</li>
+          <li>Managed spreadsheet and database work with attention to consistency and detail.</li>
+          <li>Collaborated with teams to solve workflow issues and meet project standards.</li>
+        </ul>
+      </section>
+
+      <section class="grid">
+        <div>
+          <h2>Education</h2>
+          <h3>Bachelor of Business Administration</h3>
+          <p class="meta">Completed in 2023 | Nepal</p>
+          <p>Business, marketing, communication, research, strategy, and analytics foundation.</p>
+        </div>
+        <div>
+          <h2>Certifications & Programs</h2>
+          <ul>
+            <li>Academic Writing Certification</li>
+            <li>Digital Marketing Learning & Training</li>
+            <li>Streeshakti Program, focused on women in the energy sector and leadership development</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Digital Marketing Expertise</h2>
+        <div class="pill-list">
+          <span>Lead Generation</span>
+          <span>Social Media Marketing</span>
+          <span>Email Marketing</span>
+          <span>Meta Ads</span>
+          <span>SEO</span>
+          <span>Content Marketing</span>
+          <span>Branding Strategy</span>
+          <span>Audience Research</span>
+          <span>Content Planning</span>
+          <span>Copywriting</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <div class="pill-list">
+          <span>Communication Skills</span>
+          <span>Strategic Thinking</span>
+          <span>Problem Solving</span>
+          <span>Microsoft Office</span>
+          <span>Data Analysis</span>
+          <span>Spreadsheet Management</span>
+          <span>Research Skills</span>
+          <span>Academic Writing</span>
+          <span>Team Collaboration</span>
+          <span>Critical Thinking</span>
+          <span>Digital Marketing</span>
+          <span>SEO</span>
+          <span>Content Creation</span>
+          <span>Social Media Strategy</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <p>English: Professional | Nepali: Native | Hindi: Conversational</p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PS">
+  <rect width="64" height="64" rx="8" fill="#050711" />
+  <path d="M8 48 C18 35 28 30 56 33" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".55" />
+  <path d="M7 22 C22 18 37 19 57 13" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".5" />
+  <text x="32" y="40" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">PS</text>
+</svg>
